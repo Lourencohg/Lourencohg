@@ -1,4 +1,53 @@
-## Hey there, my name is Lourenço Henrique 👋
+# Hey there, my name is Lourenço Henrique 👋
+
+
+### Electrical Engineering Undergraduate — Federal University of Ceará (UFC)
+
+Digital Design | Microelectronics | Embedded Systems | Control & Automation
+
+Interested in developing systems that connect hardware, software, and physical systems.
+
+---
+## Areas of interest
+
+### Digtal Desgin & Microlectronics
+
+### Control
+
+
+## 🛠️ Tech Stack
+
+### Programming
+
+### Hardware & Digital Design
+
+### Engineering & EDA
+
+### Infra & Tools
+
+## 📚 Currently Learning
+RTL Design and Digital Hardware
+ASIC Design Flow
+Physical Design
+Design Verification
+FPGA Development
+CMOS / Analog & Mixed-Signal Fundamentals
+Embedded Systems
+Digital Control
+Industrial Automation
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lourencohg&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lourencohg&layout=compact&theme=tokyonight"/>
+
+</div>
+
 
 <!--
 **Lourencohg/Lourencohg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
