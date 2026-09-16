@@ -58,7 +58,7 @@ Connect
 
 <p align="left"> <a href="https://www.linkedin.com/in/louren%C3%A7o-henrique-4793a2211/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/Lourencohg"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> </p>
 
-<p align="center"> <b>Engineering hardware, controlling systems, building technology.</b> </p>
+<!--<p align="center"> <b></b> </p> -->
 
 <!--
 **Lourencohg/Lourencohg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
