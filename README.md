@@ -20,22 +20,24 @@ Pssionate about building systems that connect **hardware, software, and the phys
 
 ## 🛠️ Tech Stack
 
-### Programming
+### Programming:
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
-### Hardware & Digital Design
+### Hardware description languages:
+![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1E3A5F?style=for-the-badge)
 
-### Engineering & EDA
+### Engineering & EDA:
 ![Quartus II](https://img.shields.io/badge/Quartus_II-0071C5?style=for-the-badge&logo=intel&logoColor=white)
 ![Synopsys](https://img.shields.io/badge/Synopsys_Fusion_Compiler-4B0082?style=for-the-badge)
 ![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
 
 
-### Infra & Tools
+### Infra & Tools:
 ![Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
