@@ -38,7 +38,7 @@ Pssionate about building systems that connect **hardware, software, and the phys
 
 
 ### Infra & Tools:
-![Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -56,9 +56,9 @@ Pssionate about building systems that connect **hardware, software, and the phys
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lourencohg&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<!--<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lourencohg&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>-->
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lourencohg&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lourencohg&layout=compact&theme=tokyonight&size_weight=0&count_weight=1"/>
 
 </div>
 
