@@ -1,44 +1,52 @@
-# Hey there, my name is Lourenço Henrique 👋
+# Hey there, my name is Lourenço Henrique
 
 
 ### Electrical Engineering Undergraduate — Federal University of Ceará (UFC)
 
-Digital Design | Microelectronics | Embedded Systems | Control & Automation
+**Digital Design | Microelectronics | Embedded Systems | Control & Automation**
 
-Interested in developing systems that connect hardware, software, and physical systems.
+Pssionate about building systems that connect **hardware, software, and the physical world**. From RTL and ASIC physical design to embedded firmware.
 
 ---
 
-## Areas of interest
+## 🎯 Current Focus
 
-### Digtal Desgin & Microlectronics
-
-### Control
+- 🧩 **Digital Design & Microelectronics:** RTL design (Verilog, SystemVerilog, VHDL), ASIC physical design flow.
+- 🖥️ **FPGA Development:** Pure HDL peripherals and video/game architectures (Cyclone II / Quartus II)
+- 🛠️ **Hardware & PCB Design:** Custom PCB design and prototyping in Altium Designer and KiCad
+- 🎛️ **Control & Automation:** Digital control, industrial automation, and robotics architectures
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
 ### Hardware & Digital Design
 
 ### Engineering & EDA
+![Quartus II](https://img.shields.io/badge/Quartus_II-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![Synopsys](https://img.shields.io/badge/Synopsys_Fusion_Compiler-4B0082?style=for-the-badge)
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
+
 
 ### Infra & Tools
+![Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 
 ---
 
 ## 📚 Currently Learning
-RTL Design and Digital Hardware
-ASIC Design Flow
-Physical Design
-Design Verification
-FPGA Development
-CMOS / Analog & Mixed-Signal Fundamentals
-Embedded Systems
-Digital Control
-Industrial Automation
+- ASIC Physical Design & Static Timing Analysis
+- CMOS / Analog & Mixed-Signal Fundamentals
+- Digital Control & Industrial Automation
 
 ---
 
@@ -54,9 +62,22 @@ Industrial Automation
 
 ---
 
-Connect
+## Let's Connect!
 
-<p align="left"> <a href="https://www.linkedin.com/in/louren%C3%A7o-henrique-4793a2211/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/Lourencohg"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> </p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/louren%C3%A7o-henrique-4793a2211/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Lourencohg">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+🌐 Languages
+
+🇧🇷 Portuguese - Native 🇺🇸 English - Fluent 🇩🇪 German - Beginner (A1.1)
 
 <!--<p align="center"> <b></b> </p> -->
 
